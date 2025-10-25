@@ -29,3 +29,4 @@ After supporting Apple platforms, I saw that people often describe an issue, try
 - Add export to PDF
 - Add iCloud sync# applecare-companion
 # applecare-companion
+# applecare-companion
