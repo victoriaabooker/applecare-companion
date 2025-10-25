@@ -6,8 +6,21 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		CA7206322EAC5E79000534D1 /* SupportIssue.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7206312EAC5E63000534D1 /* SupportIssue.swift */; };
+		CA7206342EAC5ED0000534D1 /* IssueStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7206332EAC5EC2000534D1 /* IssueStore.swift */; };
+		CA7206362EAC5F38000534D1 /* IssueListVeiw.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7206352EAC5F27000534D1 /* IssueListVeiw.swift */; };
+		CA7206382EAC5FB1000534D1 /* IssueDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7206372EAC5FA3000534D1 /* IssueDetailView.swift */; };
+		CA72063A2EAC6212000534D1 /* AddIssueView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7206392EAC61FF000534D1 /* AddIssueView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		CA72061A2EAC5A5F000534D1 /* AppleCareCompanion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AppleCareCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA7206312EAC5E63000534D1 /* SupportIssue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupportIssue.swift; sourceTree = "<group>"; };
+		CA7206332EAC5EC2000534D1 /* IssueStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IssueStore.swift; sourceTree = "<group>"; };
+		CA7206352EAC5F27000534D1 /* IssueListVeiw.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IssueListVeiw.swift; sourceTree = "<group>"; };
+		CA7206372EAC5FA3000534D1 /* IssueDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IssueDetailView.swift; sourceTree = "<group>"; };
+		CA7206392EAC61FF000534D1 /* AddIssueView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddIssueView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +45,7 @@
 		CA7206112EAC5A5F000534D1 = {
 			isa = PBXGroup;
 			children = (
-				CA72061C2EAC5A5F000534D1 /* AppleCareCompanion */,
+				CA72062E2EAC5D8B000534D1 /* Models */,
 				CA72061B2EAC5A5F000534D1 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +56,35 @@
 				CA72061A2EAC5A5F000534D1 /* AppleCareCompanion.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		CA72062E2EAC5D8B000534D1 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CA7206312EAC5E63000534D1 /* SupportIssue.swift */,
+				CA72062F2EAC5DC7000534D1 /* Veiw Models */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CA72062F2EAC5DC7000534D1 /* Veiw Models */ = {
+			isa = PBXGroup;
+			children = (
+				CA7206332EAC5EC2000534D1 /* IssueStore.swift */,
+				CA7206302EAC5DD6000534D1 /* Views */,
+			);
+			path = "Veiw Models";
+			sourceTree = "<group>";
+		};
+		CA7206302EAC5DD6000534D1 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CA7206392EAC61FF000534D1 /* AddIssueView.swift */,
+				CA7206372EAC5FA3000534D1 /* IssueDetailView.swift */,
+				CA7206352EAC5F27000534D1 /* IssueListVeiw.swift */,
+				CA72061C2EAC5A5F000534D1 /* AppleCareCompanion */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -119,6 +161,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CA72063A2EAC6212000534D1 /* AddIssueView.swift in Sources */,
+				CA7206382EAC5FB1000534D1 /* IssueDetailView.swift in Sources */,
+				CA7206342EAC5ED0000534D1 /* IssueStore.swift in Sources */,
+				CA7206362EAC5F38000534D1 /* IssueListVeiw.swift in Sources */,
+				CA7206322EAC5E79000534D1 /* SupportIssue.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -251,6 +298,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QW6RVVMQY5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -258,6 +306,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -282,6 +331,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QW6RVVMQY5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -289,6 +339,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
